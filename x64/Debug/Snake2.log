@@ -1,0 +1,94 @@
+﻿  Snake2.cpp
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(35,53): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(35,47): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(35,43): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(35,31): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(42,57): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(42,51): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(42,47): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(42,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(44,58): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(44,52): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(44,48): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(44,36): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(55,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(54,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Snake2.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Snake2.cpp(36,42): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Snake2.cpp(37,46): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Snake2.cpp(46,20): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Snake2.cpp(52,11): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Snake2.cpp(55,12): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Snake2.cpp(63,24): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  main.cpp
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(35,53): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(35,47): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(35,43): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(35,31): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(42,57): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(42,51): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(42,47): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(42,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(44,58): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(44,52): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(44,48): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(44,36): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(55,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\Snake2\Node.h(54,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+  Generating Code...
+  Snake2.vcxproj -> C:\0_FRANCISCA\LASALLE\2YEAR\2D_Game_Porgramming\Assignments\Snake2\x64\Debug\Snake2.exe
